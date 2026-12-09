@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, Filter, MoreVertical } from 'lucide-react';
+import { Search, Filter } from 'lucide-react';
 
 // Mock Data for our machines
 const mockAssets = [
